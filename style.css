@@ -377,3 +377,8 @@ body.dark .to-top { background: #7aa2ff; color: #0b1426; }
 .section:not(.hero-section) { background-image: radial-gradient(rgba(15,42,82,0.09) 1.2px, transparent 1.2px); background-size: 22px 22px; }
 .contact { background-image: radial-gradient(rgba(255,255,255,0.08) 1.2px, transparent 1.2px) !important; }
 body.dark .section:not(.hero-section) { background-image: radial-gradient(rgba(219,230,255,0.06) 1.2px, transparent 1.2px); }
+/* 3 number boxes: the last one goes full width */
+.stat:nth-child(3) { grid-column: span 2; }
+/* hide all number boxes in About Me */
+.stats { display: none; }
+.about-grid { grid-template-columns: 1fr; }
