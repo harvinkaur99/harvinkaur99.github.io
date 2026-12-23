@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harvin Kaur — Portfolio</title>
+  <meta name="description" content="Harvin Kaur – Digital Business & Data Science student in Hamburg. SQL, Python, Power BI. Looking for a 6-month internship from March 2027." />
+
+  <!-- Browser tab icon (navy HK) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a52'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'%3EHK%3C/text%3E%3C/svg%3E" />
+
+  <!-- Link preview (LinkedIn, WhatsApp, ...) – works once the site is online -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harvin Kaur — Data Portfolio" />
+  <meta property="og:description" content="Digital Business & Data Science student in Hamburg · SQL, Python, Power BI · Looking for an internship from March 2027." />
+  <meta property="og:image" content="https://harvinkaur99.github.io/images/harvin.png" />
+  <meta property="og:url" content="https://harvinkaur99.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP MENU BAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="progress" id="progress"></div>
+    <div class="nav-inner">
+      <a href="#home" class="brand">HK<span>.</span></a>
+      <nav class="menu" id="menu">
+        <a href="#home" class="active" data-i18n="n1">Home</a>
+        <a href="#about" data-i18n="n2">About Me</a>
+        <a href="#experience" data-i18n="n3">Experience</a>
+        <a href="#projects" data-i18n="n4">Projects</a>
+        <a href="#skills" data-i18n="n5">Skills &amp; Education</a>
+        <a href="#beyond" data-i18n="n7">Beyond Data</a>
+        <a href="#contact" data-i18n="n8">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button id="themeBtn" class="theme-btn" aria-label="Dark mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="menuBtn" class="menu-btn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HOME ================= -->
+    <section id="home" class="section hero-section">
+      <div class="hero-bg" aria-hidden="true"><span class="blob blob1"></span><span class="blob blob2"></span></div>
+      <div class="container hero">
+        <div class="hero-text">
+          <p class="badge"><span class="dot"></span> <span data-i18n="badge">Looking for a 6-month internship in IT, Data Analytics or Digitalization · from March 2027</span></p>
+          <p class="hello" data-i18n="hello">Hello, I'm</p>
+          <h1>Harvin <span class="grad">Kaur</span></h1>
+          <h2 data-i18n="role">Digital Business &amp; Data Science Student</h2>
+          <p class="intro" data-i18n="intro">I enjoy exploring data, discovering insights and using technology to solve business problems. Welcome to my portfolio!</p>
+          <div class="buttons">
+            <a href="#projects" class="btn btn-primary"><span data-i18n="btn_projects">Explore My Projects</span> <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/harvinkaur99" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/harvinkaur99" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:harvinsaini99@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <span class="loc"><i class="fa-solid fa-location-dot"></i> <b data-i18n="city">Hamburg, Germany</b></span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/harvin.png" alt="Harvin Kaur" onerror="this.parentElement.classList.add('no-photo'); this.remove();" />
+          <span class="photo-fallback">HK</span>
+        </div>
+      </div>
+      <!-- small facts bar under the cover -->
+      <div class="container facts">
+        <div><i class="fa-solid fa-graduation-cap"></i><span><b>B.Sc.</b> Digital Business &amp; Data Science</span></div>
+        <div><i class="fa-solid fa-database"></i><span><b>SQL · Python · R</b> Power BI</span></div>
+        <div><i class="fa-solid fa-briefcase"></i><span><b data-i18n="f_ups">2 years</b> <i data-i18n="f_ups2">part-time at UPS</i></span></div>
+        <div><i class="fa-solid fa-calendar-check"></i><span><b data-i18n="f_from">From 03/2027</b> <i data-i18n="f_intern">available for internship</i></span></div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="section">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_about">Get to know me</p>
+        <h2 class="title" data-i18n="n2">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="about1">I'm a <strong>Digital Business &amp; Data Science student (B.Sc.)</strong> at the University of Europe for Applied Sciences in Hamburg, with <strong>two years of part-time experience at UPS</strong>.</p>
+            <p data-i18n="about2">At work I process data records and check export documents every day, so accuracy is second nature to me. In my own projects I use <strong>SQL, PostgreSQL, Python and Power BI</strong> to clean data, answer business questions and build dashboards.</p>
+            <p data-i18n="about3">Outside of data, I love endurance challenges – from half marathons to a 50 km march.</p>
+          </div>
+          <div class="stats">
+            <div class="stat"><i class="fa-solid fa-users"></i><b class="count" data-to="3900" data-sep="1">0</b><span data-i18n="st1">customer records cleaned</span></div>
+            <div class="stat"><i class="fa-solid fa-keyboard"></i><b>60–70</b><span data-i18n="st2">data records per shift at UPS</span></div>
+            <div class="stat"><i class="fa-solid fa-chart-line"></i><b class="count" data-to="0.999" data-dec="3">0</b><span data-i18n="st3">R² in my regression project</span></div>
+            <div class="stat"><i class="fa-solid fa-person-hiking"></i><b><span class="count" data-to="50">0</span> km</b><span data-i18n="st4">longest march completed</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section alt">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_exp">Where I work</p>
+        <h2 class="title" data-i18n="n3">Experience</h2>
+        <div class="timeline">
+        <span class="tl-dot"></span>
+        <div class="exp-card">
+          <div class="exp-side">
+            <div class="exp-icon"><i class="fa-solid fa-box"></i></div>
+            <span class="date" data-i18n="job_date">12/2024 – present</span>
+            <div class="exp-stat"><b>60–70</b><span data-i18n="es1">data records per shift</span></div>
+            <div class="exp-stat"><b data-i18n="es2b">2 years</b><span data-i18n="es2">part-time experience</span></div>
+          </div>
+          <div class="exp-body">
+            <h3 data-i18n="job_title">Warehouse Operations &amp; Export Processing Associate</h3>
+            <p class="where" data-i18n="job_where">UPS · Hamburg · part-time</p>
+            <ul data-i18n="job_list">
+              <li>Entering and processing approx. 60–70 data records per four-hour shift</li>
+              <li>Preparing and checking export documents for accuracy and completeness</li>
+              <li>Inspecting damaged parcels and documenting damage reports</li>
+              <li>Supporting administrative tasks in warehouse and export operations</li>
+            </ul>
+            <p class="small-label" data-i18n="es_skills">Skills I use every day</p>
+            <div class="tags" data-i18n="es_tags"><span>Data entry</span><span>Accuracy</span><span>Export documents</span><span>Documentation</span><span>Teamwork</span></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_proj">What I've built</p>
+        <h2 class="title" data-i18n="n4">Projects</h2>
+        <div class="projects">
+
+          <article class="project">
+            <a href="images/customer.png" target="_blank" class="p-img"><img src="images/customer.png" alt="Customer Behavior Analysis dashboard" onerror="this.remove()" />
+              <div class="mock-dash">
+                <div class="kpis"><span><b>3,900</b>customers</span><span><b>10</b>questions</span><span><b>BI</b>dashboard</span></div>
+                <div class="mbars"><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:90%"></i><i style="--h:65%"></i><i style="--h:80%"></i></div>
+              </div></a>
+            <div class="p-body">
+              <span class="p-num">Project 01</span>
+              <h3 data-i18n="p1_title">Customer Behavior Analysis</h3>
+              <p data-i18n="p1_text">Cleaned 3,900 customer records in Python, built a PostgreSQL database, answered 10 business questions with SQL and built a Power BI dashboard with KPIs.</p>
+              <div class="tags"><span>Python</span><span>PostgreSQL</span><span>Power BI</span></div>
+              <a href="https://github.com/harvinkaur99/customer-behavior-analysis" target="_blank" rel="noopener" class="gh"><i class="fa-brands fa-github"></i> <span data-i18n="gh">View on GitHub</span></a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="https://github.com/harvinkaur99/Product-Customer-Revenue-Analysis-using-SQL" target="_blank" class="p-img code-window">
+              <div class="code-top"><i></i><i></i><i></i><span>revenue_analysis.sql</span></div>
+<pre><span class="k">SELECT</span> product_name,
+  <span class="k">CASE WHEN</span> price &gt;= <span class="n">100</span> <span class="k">THEN</span> <span class="s">'Premium'</span>
+       <span class="k">WHEN</span> price &gt;= <span class="n">50</span>  <span class="k">THEN</span> <span class="s">'Mid'</span>
+       <span class="k">ELSE</span> <span class="s">'Budget'</span> <span class="k">END AS</span> category,
+  <span class="f">SUM</span>(revenue) <span class="k">AS</span> total_revenue
+<span class="k">FROM</span> orders <span class="k">GROUP BY</span> <span class="n">1</span>, <span class="n">2</span>;</pre>
+            </a>
+            <div class="p-body">
+              <span class="p-num">Project 02</span>
+              <h3 data-i18n="p2_title">Product &amp; Revenue Analysis</h3>
+              <p data-i18n="p2_text">Checked data quality (missing prices, duplicates, products without orders), segmented customers and products with CASE WHEN and analysed revenue by age group and price category.</p>
+              <div class="tags"><span>SQL</span><span data-i18n="tag_q">Data Quality</span><span data-i18n="tag_s">Segmentation</span></div>
+              <a href="https://github.com/harvinkaur99/Product-Customer-Revenue-Analysis-using-SQL" target="_blank" rel="noopener" class="gh"><i class="fa-brands fa-github"></i> <span data-i18n="gh">View on GitHub</span></a>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="images/tree.png" target="_blank" class="p-img"><img src="images/tree.png" alt="Regression chart of tree data" onerror="this.remove()" />
+              <svg class="mock-reg" viewBox="0 0 300 160" aria-hidden="true">
+                <line x1="30" y1="135" x2="285" y2="135" stroke="#c9d6ea" stroke-width="2"/>
+                <line x1="30" y1="15" x2="30" y2="135" stroke="#c9d6ea" stroke-width="2"/>
+                <g fill="#3b74d6" opacity=".55">
+                  <circle cx="45" cy="125" r="4"/><circle cx="62" cy="116" r="4"/><circle cx="78" cy="104" r="4"/><circle cx="95" cy="95" r="4"/>
+                  <circle cx="112" cy="80" r="4"/><circle cx="130" cy="72" r="4"/><circle cx="150" cy="58" r="4"/><circle cx="170" cy="50" r="4"/>
+                  <circle cx="190" cy="42" r="4"/><circle cx="212" cy="36" r="4"/><circle cx="235" cy="32" r="4"/><circle cx="258" cy="30" r="4"/>
+                </g>
+                <line x1="35" y1="122" x2="275" y2="30" stroke="#9fb6dc" stroke-width="2" stroke-dasharray="6 5"/>
+                <path d="M35 128 C 110 85, 170 45, 275 28" fill="none" stroke="#0f2a52" stroke-width="3"/>
+                <text x="200" y="120" font-size="13" font-family="Inter, sans-serif" fill="#0f2a52" font-weight="700">R² = 0.999</text>
+              </svg></a>
+            <div class="p-body">
+              <span class="p-num">Project 03</span>
+              <h3 data-i18n="p3_title">Regression Analysis of Tree Data</h3>
+              <p data-i18n="p3_text">Analysed tree age and tree height with Python, compared linear vs. polynomial regression (R² 0.90 / 0.999) and visualised the results with Matplotlib.</p>
+              <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Matplotlib</span></div>
+              <a href="https://github.com/harvinkaur99/Im-Wald---Regression-Analysis" target="_blank" rel="noopener" class="gh"><i class="fa-brands fa-github"></i> <span data-i18n="gh">View on GitHub</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS & EDUCATION ================= -->
+    <section id="skills" class="section alt">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_skills">What I know</p>
+        <h2 class="title" data-i18n="n5">Skills &amp; Education</h2>
+        <div class="two-col">
+          <div class="box">
+            <h3><i class="fa-solid fa-screwdriver-wrench"></i> <span data-i18n="skills">Skills</span></h3>
+            <p class="small-label" data-i18n="sk_data">Data &amp; Programming</p>
+            <div class="skill-grid">
+              <div class="sk"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+              <div class="sk"><i class="fa-solid fa-server"></i><span>PostgreSQL</span></div>
+              <div class="sk"><i class="fa-brands fa-python"></i><span>Python</span></div>
+              <div class="sk"><i class="fa-brands fa-r-project"></i><span>R</span></div>
+              <div class="sk"><i class="fa-solid fa-chart-column"></i><span>Power BI</span></div>
+              <div class="sk"><i class="fa-solid fa-table"></i><span>Excel</span></div>
+            </div>
+            <p class="small-label" data-i18n="sk_libs">Python libraries</p>
+            <div class="tags"><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span></div>
+            <p class="small-label" data-i18n="sk_bi">Analysis &amp; BI</p>
+            <div class="tags" data-i18n="sk_bi_tags"><span>Dashboards &amp; KPIs</span><span>Data cleaning</span><span>EDA</span><span>Reporting</span><span>MS Office</span></div>
+            <p class="small-label" data-i18n="sk_soft">Soft skills</p>
+            <div class="tags" data-i18n="sk_soft_tags"><span>Accuracy</span><span>Teamwork</span><span>Problem-solving</span><span>Communication</span></div>
+            <p class="small-label" data-i18n="sk_lang">Languages</p>
+            <div class="lang-bars">
+              <div class="lbar"><span data-i18n="lg_en">English</span><b>C1</b><i><em style="--w:85%"></em></i></div>
+              <div class="lbar"><span data-i18n="lg_de">German</span><b>B1</b><i><em style="--w:55%"></em></i></div>
+              <div class="lbar"><span>Hindi</span><b data-i18n="lg_native">native</b><i><em style="--w:100%"></em></i></div>
+            </div>
+          </div>
+          <div class="box">
+            <h3><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="edu">Education</span></h3>
+            <div class="edu">
+              <span class="date" data-i18n="uni_date">09/2024 – 02/2028 (expected)</span>
+              <h4>B.Sc. Digital Business &amp; Data Science</h4>
+              <p>University of Europe for Applied Sciences, Hamburg</p>
+              <p class="small" data-i18n="uni_focus">Focus: Data Analytics, Big Data, Programming &amp; IT, Digital Business</p>
+            </div>
+            <div class="edu">
+              <span class="date">04/2019 – 04/2020</span>
+              <h4 data-i18n="school">Higher Secondary Education</h4>
+              <p data-i18n="school_where">Central Board of Secondary Education (CBSE), India</p>
+            </div>
+            <h3 class="mt"><i class="fa-solid fa-certificate"></i> <span data-i18n="certs">Certificates</span></h3>
+            <div class="edu"><h4>Power BI for Beginners</h4><p>Microsoft · 2026</p></div>
+            <div class="edu"><h4>Google Ads Search Certification</h4><p>Google · 2026</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BEYOND DATA ================= -->
+    <!-- PHOTOS: images/mammutmarsch/  images/megamarsch/  images/running/
+         Name the photos 1.jpg, 2.jpg, 3.jpg ... (.jpeg and .png also work) -->
+    <section id="beyond" class="section">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_beyond">Outside of work</p>
+        <h2 class="title" data-i18n="n7">Beyond Data</h2>
+        <div class="beyond-grid">
+
+          <article class="b-card" data-folder="mammutmarsch">
+            <div class="b-img"><i class="fa-solid fa-person-hiking"></i></div>
+            <div class="b-text"><h3>Mammutmarsch</h3><p data-i18n="b1">30 km completed</p></div>
+          </article>
+
+          <article class="b-card" data-folder="megamarsch">
+            <div class="b-img"><i class="fa-solid fa-medal"></i></div>
+            <div class="b-text"><h3>Megamarsch</h3><p data-i18n="b2">50 km completed</p></div>
+          </article>
+
+          <article class="b-card" data-folder="running">
+            <div class="b-img"><i class="fa-solid fa-person-running"></i></div>
+            <div class="b-text"><h3 data-i18n="b4_t">Half Marathon</h3><p data-i18n="b4">Half marathon and community runs in Hamburg</p></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <p class="label" data-i18n="l_contact">Get in touch</p>
+        <h2 class="title" data-i18n="c_title">Let's work together!</h2>
+        <p class="contact-text" data-i18n="c_text">Looking for an intern from March 2027? I'd love to hear from you.</p>
+        <div class="contact-links">
+          <a href="mailto:harvinsaini99@gmail.com"><i class="fa-solid fa-envelope"></i> harvinsaini99@gmail.com</a>
+          <a href="https://www.linkedin.com/in/harvinkaur99" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/harvinkaur99" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span><i class="fa-solid fa-location-dot"></i> <b data-i18n="city">Hamburg, Germany</b></span>
+        </div>
+
+        <!-- Contact form: opens the visitor's email program with the message ready to send -->
+        <form id="contactForm" class="contact-form">
+          <h3 data-i18n="form_title">Or send me a message</h3>
+          <div class="form-row">
+            <input type="text" id="fName" required data-i18n-ph="ph_name" placeholder="Your name" />
+            <input type="email" id="fEmail" required data-i18n-ph="ph_email" placeholder="Your email" />
+          </div>
+          <textarea id="fMsg" rows="4" required data-i18n-ph="ph_msg" placeholder="Your message"></textarea>
+          <button type="submit" class="btn btn-light"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="form_send">Send message</span></button>
+        </form>
+
+        <footer class="footer">© <span id="year"></span> Harvin Kaur</footer>
+      </div>
+    </section>
+  </main>
+
+  <a href="#home" id="toTop" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <!-- Photo viewer -->
+  <div id="lightbox" class="lightbox">
+    <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <img id="lbImg" alt="Event photo" />
+    <button class="lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+    <span id="lbCount" class="lb-count"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
